@@ -3,10 +3,10 @@
 Final-year Computer Engineering student at İskenderun Technical University (Türkiye), working on **machine learning** and **backend** systems.
 I like building things end to end: collecting the data, training the model, and shipping the API and app around it.
 
-- 🔭 Currently building a **traffic forecasting & departure-time assistant** for İskenderun and Istanbul (graduation project)
-- 🏆 **1st place**, TUA (Turkish Space Agency) Astro Hackathon, Hatay region — AI/ML lead
-- 💼 Software engineering intern at ZAK Yazılım (Spring Boot, PostgreSQL, Next.js), summer 2026
-- 🎯 Open to **long-term internships**, **part-time/remote** roles and **junior ML / Data / Backend** positions (graduating 2027)
+- Currently building a **traffic forecasting & departure-time assistant** for İskenderun and Istanbul (graduation project)
+- **1st place**, TUA (Turkish Space Agency) Astro Hackathon, Hatay region — AI/ML lead
+- Software engineering intern at ZAK Yazılım (Spring Boot, PostgreSQL, Next.js), summer 2026
+- Open to **long-term internships**, **part-time/remote** roles and **junior ML / Data / Backend** positions (graduating 2027)
 
 ## Featured work
 
